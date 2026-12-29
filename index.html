@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Koh Repository — Thư viện tra cứu kỹ năng trợ lý AI tiếng Việt, tìm theo nhu cầu công việc, bộ quy trình 5 bước, góc thực hành và kiểm tra an toàn mã nguồn mở." />
+  <title>Koh Repository — Thư viện Kỹ năng Trợ lý AI mở</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#kham-pha" class="brand" aria-label="Koh Repository — Trang chủ">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+        </span>
+        <span>Koh Repository</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Điều hướng chính">
+        <a class="nav-link" data-view="kham-pha" href="#kham-pha">Khám phá</a>
+        <a class="nav-link" data-view="tim-viec" href="#tim-viec">Tìm theo việc</a>
+        <a class="nav-link" data-view="bo-quy-trinh" href="#bo-quy-trinh">Bộ quy trình</a>
+        <a class="nav-link" data-view="thuc-hanh" href="#thuc-hanh">Góc thực hành</a>
+        <a class="nav-link" data-view="huong-dan" href="#huong-dan">Hướng dẫn</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" title="Đổi giao diện sáng / tối" aria-label="Đổi giao diện sáng tối">
+          <span id="theme-icon" aria-hidden="true">☀️</span>
+        </button>
+        <a href="#da-luu" class="icon-btn" title="Kỹ năng đã lưu cục bộ">
+          <span>♥</span>
+          <span class="btn-label-hide-sm">Đã lưu</span>
+          <span id="saved-count-badge" class="saved-badge">0</span>
+        </a>
+        <div class="menu-wrap">
+          <button id="menu-toggle" class="icon-btn" type="button" aria-expanded="false" aria-controls="menu-popover">
+            <span>☰</span>
+            <span class="btn-label-hide-sm">Mục lục</span>
+          </button>
+          <div id="menu-popover" class="menu-popover" role="menu">
+            <div class="menu-grid">
+              <a class="menu-item" data-view="kham-pha" href="#kham-pha"><strong>Khám phá</strong><span>381 kỹ năng mở</span></a>
+              <a class="menu-item" data-view="tim-viec" href="#tim-viec"><strong>Tìm theo việc</strong><span>Gợi ý theo mô tả</span></a>
+              <a class="menu-item" data-view="bo-quy-trinh" href="#bo-quy-trinh"><strong>Bộ quy trình</strong><span>10 bộ 5 bước</span></a>
+              <a class="menu-item" data-view="thuc-hanh" href="#thuc-hanh"><strong>Góc thực hành</strong><span>6 bài chạy thử</span></a>
+              <a class="menu-item" data-view="huong-dan" href="#huong-dan"><strong>Hướng dẫn</strong><span>6 bước cho người mới</span></a>
+              <a class="menu-item" data-view="kiem-tra" href="#kiem-tra"><strong>Kiểm tra an toàn</strong><span>Soi rủi ro SKILL.md</span></a>
+              <a class="menu-item" data-view="xu-huong" href="#xu-huong"><strong>Xu hướng</strong><span>Nhiều sao &amp; mới nhất</span></a>
+              <a class="menu-item" data-view="kho-nguon" href="#kho-nguon"><strong>Kho nguồn</strong><span>11 kho GitHub mở</span></a>
+              <a class="menu-item" data-view="da-luu" href="#da-luu"><strong>Đã lưu</strong><span>Bộ sưu tập cá nhân</span></a>
+              <button class="menu-item" type="button" id="open-policy-menu" style="text-align:left;background:transparent;cursor:pointer;"><strong>Quy ước &amp; An toàn</strong><span>Lưu ý sử dụng</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 1. KHÁM PHÁ -->
+    <section id="view-kham-pha" class="view-section">
+      <div class="hero-card">
+        <div class="eyebrow">Cộng đồng mã nguồn mở · Hoàn toàn ngoại tuyến</div>
+        <h1 class="hero-title">Thư viện Kỹ năng Trợ lý AI</h1>
+        <p class="hero-subtitle">
+          Tra cứu, so sánh, ghép bộ quy trình và kiểm tra an toàn kỹ năng (Skill) cho các trợ lý lập trình AI trước khi cài vào máy.
+        </p>
+        <div class="search-bar">
+          <span aria-hidden="true">🔍</span>
+          <input id="explore-search" type="search" placeholder="Tìm kỹ năng theo tên, tác vụ, công cụ... (ví dụ: playwright, excel, bảo mật)" autocomplete="off" />
+          <span class="kbd">/</span>
+        </div>
+        <div class="hero-stats" id="hero-stats"></div>
+      </div>
+
+      <div class="cat-tabs" id="cat-tabs" role="tablist" aria-label="Danh mục kỹ năng"></div>
+
+      <div class="toolbar">
+        <div class="tool-pills" id="tool-pills" aria-label="Lọc theo công cụ AI"></div>
+        <div class="toolbar-right">
+          <button id="filter-new-btn" class="pill" type="button">✨ Mới thêm (7 ngày)</button>
+          <select id="explore-sort" class="select-input" aria-label="Sắp xếp">
+            <option value="stars">Nhiều sao nhất</option>
+            <option value="views">Xem nhiều nhất</option>
+            <option value="newest">Mới thêm gần đây</option>
+            <option value="name">Tên A → Z</option>
+          </select>
+          <button id="view-mode-btn" class="icon-btn" type="button" title="Chuyển dạng lưới / danh sách">⊞ Lưới</button>
+        </div>
+      </div>
+
+      <div class="results-meta">
+        <span id="explore-count">Đang tải dữ liệu...</span>
+        <button id="clear-filters-btn" class="btn btn-sm btn-ghost" type="button" style="display:none;">Xóa bộ lọc</button>
+      </div>
+
+      <div id="skills-grid" class="skills-grid"></div>
+      <div style="text-align:center;margin-top:24px;">
+        <button id="load-more-btn" class="btn" type="button" style="display:none;">Xem thêm kỹ năng</button>
+      </div>
+    </section>
+
+    <!-- 2. TÌM THEO VIỆC (AI FINDER) -->
+    <section id="view-tim-viec" class="view-section">
+      <div class="section-head">
+        <div class="eyebrow">01 / Tìm theo nhu cầu</div>
+        <h1>Mô tả công việc để gợi ý kỹ năng</h1>
+        <p>Nhập yêu cầu bằng tiếng Việt tự nhiên; bộ phân tích cục bộ sẽ nhận diện lĩnh vực, công nghệ và nhóm kỹ năng phù hợp theo từng giai đoạn triển khai.</p>
+      </div>
+
+      <div class="panel" style="margin-bottom:22px;">
+        <label for="finder-input" style="display:block;font-weight:600;margin-bottom:8px;">Bạn đang muốn làm việc gì?</label>
+        <textarea id="finder-input" class="textarea-input" rows="3" placeholder="Ví dụ: Kiểm thử giỏ hàng trà sữa bằng Playwright và tự động hóa kiểm tra giao diện..."></textarea>
+
+        <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:14px;">
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+            <select id="finder-tool" class="select-input" aria-label="Chọn công cụ AI">
+              <option value="">Tự nhận diện công cụ</option>
+            </select>
+            <button id="finder-submit" class="btn btn-primary" type="button">Tìm kỹ năng phù hợp →</button>
+          </div>
+          <div class="tool-pills" id="finder-chips">
+            <button type="button" class="pill" data-prompt="Kiểm thử giỏ hàng trà sữa bằng Playwright">Kiểm thử giỏ hàng Playwright</button>
+            <button type="button" class="pill" data-prompt="Tổng hợp doanh thu từ Excel và làm báo cáo dữ liệu">Tổng hợp doanh thu từ Excel</button>
+            <button type="button" class="pill" data-prompt="Soạn bài giảng PowerPoint và tài liệu hướng dẫn">Soạn bài giảng PowerPoint</button>
+            <button type="button" class="pill" data-prompt="Thiết kế giao diện di động bằng Next.js và tối ưu trải nghiệm">Thiết kế giao diện Next.js</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="finder-results"></div>
+    </section>
+
+    <!-- 3. BỘ QUY TRÌNH (SKILL PACKS) -->
+    <section id="view-bo-quy-trinh" class="view-section">
+      <div class="section-head">
+        <div class="eyebrow">02 / Quy trình 5 bước</div>
+        <h1>Bộ quy trình kỹ năng theo mục tiêu</h1>
+        <p>10 bộ kỹ năng ghép sẵn từ lúc lên kế hoạch, thực thi đến kiểm thử và bàn giao. Bấm vào từng bộ để xem 5 bước chi tiết và câu lệnh mẫu.</p>
+      </div>
+      <div class="tool-pills" id="pack-tool-pills" style="margin-bottom:18px;"></div>
+      <div id="packs-container"></div>
+    </section>
+
+    <!-- 4. GÓC THỰC HÀNH (SHOWROOM) -->
+    <section id="view-thuc-hanh" class="view-section">
+      <div class="section-head">
+        <div class="eyebrow">03 / Góc thực hành tương tác</div>
+        <h1>6 bài tập chạy thật ngay trên trình duyệt</h1>
+        <p>Mỗi bài gắn với một kỹ năng tiêu biểu, có mô phỏng trạng thái ban đầu / kết quả mong đợi, câu lệnh mẫu và trang thực hành tương tác độc lập hoàn toàn trên máy bạn.</p>
+      </div>
+      <div id="showroom-grid" class="two-col-grid"></div>
+    </section>
+
+    <!-- 5. HƯỚNG DẪN -->
+    <section id="view-huong-dan" class="view-section">
+      <div class="section-head">
+        <div class="eyebrow">04 / Sổ tay người mới</div>
+        <h1>6 bước dùng kỹ năng AI đầu tiên</h1>
+        <p>Lộ trình thực hành ngắn gọn với bài mẫu <strong>Bếp Trà</strong> và kỹ năng <code>webapp-testing</code> (kiểm thử giao diện web bằng Playwright).</p>
+      </div>
+      <div id="guide-steps"></div>
+    </section>
+
+    <!-- 6. KIỂM TRA AN TOÀN (CHECKER) -->
+    <section id="view-kiem-tra" class="view-section">
+      <div class="section-head">
+        <div class="eyebrow">05 / Kiểm tra an toàn &amp; trùng lặp</div>
+        <h1>Soi rủi ro tệp SKILL.md trước khi cài</h1>
+        <p>Phân tích tĩnh quyền truy cập (dòng lệnh, tệp tin, mạng, khóa bí mật), cảnh báo chỉ dẫn độc hại và đối chiếu trùng lặp với 381 kỹ năng hiện có.</p>
+      </div>
+
+      <div class="panel" style="margin-bottom:20px;">
+        <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:14px;">
+          <div class="preview-toggle" style="margin:0;">
+            <button type="button" id="checker-tab-paste" class="active">Dán nội dung SKILL.md</button>
+            <button type="button" id="checker-tab-url">Nhập đường dẫn GitHub</button>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" id="checker-sample-safe" class="btn btn-sm">Thử mẫu an toàn</button>
+            <button type="button" id="checker-sample-danger" class="btn btn-sm">Thử mẫu nguy hiểm</button>
+          </div>
+        </div>
+
+        <div id="checker-paste-pane">
+          <textarea id="checker-markdown" class="textarea-input textarea-code" rows="9" placeholder="Dán toàn bộ nội dung tệp SKILL.md vào đây để quét quyền hạn và rủi ro..."></textarea>
+        </div>
+
+        <div id="checker-url-pane" style="display:none;">
+          <input id="checker-url" class="text-input" type="url" placeholder="https://github.com/owner/repo/blob/main/skills/.../SKILL.md" />
+          <p style="font-size:12.5px;color:var(--text-muted);margin:8px 0 0;">
+            Hệ thống sẽ tự chuyển sang đường dẫn tệp thô trên GitHub (<code>raw.githubusercontent.com</code>) để tải và phân tích trực tiếp trên trình duyệt khi có mạng.
+          </p>
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:14px;">
+          <button id="checker-run" class="btn btn-primary" type="button">Quét an toàn ngay →</button>
+          <span style="font-size:12.5px;color:var(--text-muted);">Chạy hoàn toàn trên máy bạn — không gửi nội dung ra máy chủ ngoài.</span>
+        </div>
+      </div>
+
+      <div id="checker-results"></div>
+    </section>
+
+    <!-- 7. XU HƯỚNG -->
+    <section id="view-xu-huong" class="view-section">
+      <div class="section-head">
+        <div class="eyebrow">06 / Bảng xếp hạng</div>
+        <h1>Xu hướng kỹ năng nổi bật</h1>
+        <p>Tổng hợp các kỹ năng có lượng sao cao nhất và các kỹ năng vừa được cập nhật gần đây từ 11 kho mã nguồn mở.</p>
+      </div>
+      <div id="trending-content"></div>
+    </section>
+
+    <!-- 8. KHO NGUỒN -->
+    <section id="view-kho-nguon" class="view-section">
+      <div class="section-head">
+        <div class="eyebrow">07 / Minh bạch nguồn mở</div>
+        <h1>11 kho mã nguồn mở trên GitHub</h1>
+        <p>Danh sách đầy đủ các kho công khai được tổng hợp vào thư viện, kèm số sao, số bản rẽ nhánh, số kỹ năng và giấy phép nguồn mở tương ứng.</p>
+      </div>
+      <div id="sources-grid" class="two-col-grid"></div>
+    </section>
+
+    <!-- 9. ĐÃ LƯU -->
+    <section id="view-da-luu" class="view-section">
+      <div class="section-head">
+        <div class="eyebrow">08 / Bộ sưu tập cá nhân</div>
+        <h1>Kỹ năng đã lưu trên máy</h1>
+        <p>Lưu ngay trên bộ nhớ cục bộ trình duyệt (không cần đăng nhập tài khoản). Bạn có thể xuất tệp JSON để sao lưu hoặc chia sẻ cho thành viên khác.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px;">
+        <button id="export-saved-btn" class="btn btn-sm" type="button">⬇ Xuất danh sách (JSON)</button>
+        <label class="btn btn-sm" style="cursor:pointer;">
+          ⬆ Nhập danh sách (JSON)
+          <input id="import-saved-input" type="file" accept="application/json" style="display:none;" />
+        </label>
+        <button id="clear-saved-btn" class="btn btn-sm btn-ghost" type="button">Xóa tất cả đã lưu</button>
+      </div>
+      <div id="saved-grid" class="skills-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong style="font-size:16px;color:var(--text);">Koh Repository</strong>
+          <p style="margin:8px 0 12px;max-width:440px;">
+            Thư viện tra cứu kỹ năng trợ lý AI tiếng Việt phục vụ học tập và nghiên cứu mã nguồn mở. Chạy trực tiếp trên trình duyệt, không thu thập dữ liệu cá nhân.
+          </p>
+          <div class="notice-box" style="max-width:460px;">
+            <strong>Lưu ý độ chính xác &amp; an toàn:</strong> Dữ liệu kỹ năng tổng hợp từ các kho mở trên GitHub tại thời điểm đóng gói. Luôn đọc kỹ nội dung tệp <code>SKILL.md</code> trước khi chạy lệnh cài đặt trên máy cá nhân.
+          </div>
+        </div>
+        <div>
+          <strong style="color:var(--text);">Thư viện</strong>
+          <ul class="footer-links">
+            <li><a href="#kham-pha">Khám phá kỹ năng</a></li>
+            <li><a href="#bo-quy-trinh">Bộ quy trình 5 bước</a></li>
+            <li><a href="#thuc-hanh">Góc thực hành</a></li>
+            <li><a href="#huong-dan">Sổ tay người mới</a></li>
+            <li><a href="#kho-nguon">11 kho nguồn mở</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong style="color:var(--text);">Công cụ</strong>
+          <ul class="footer-links">
+            <li><a href="#tim-viec">Tìm theo nhu cầu</a></li>
+            <li><a href="#kiem-tra">Kiểm tra an toàn</a></li>
+            <li><a href="#xu-huong">Xu hướng nổi bật</a></li>
+            <li><a href="#da-luu">Kỹ năng đã lưu</a></li>
+            <li><a href="#" id="open-policy-footer">Quy ước &amp; giấy phép</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Phiên bản nghiên cứu nội bộ · Mã nguồn mở cộng đồng</span>
+        <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Lên đầu trang ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Backdrop -->
+  <div id="backdrop" class="backdrop"></div>
+
+  <!-- Skill Detail Slide-Over Drawer -->
+  <aside id="skill-drawer" class="drawer" aria-hidden="true" aria-label="Chi tiết kỹ năng">
+    <div class="drawer-head">
+      <strong id="drawer-title" style="font-size:17px;">Chi tiết kỹ năng</strong>
+      <button id="drawer-close" class="icon-btn" type="button" aria-label="Đóng">✕</button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+  </aside>
+
+  <!-- Policy & Safety Modal -->
+  <div id="policy-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="policy-modal-title">
+    <div class="drawer-head">
+      <strong id="policy-modal-title" style="font-size:17px;">Quy ước sử dụng &amp; An toàn mã nguồn mở</strong>
+      <button id="policy-close" class="icon-btn" type="button" aria-label="Đóng">✕</button>
+    </div>
+    <div class="drawer-body">
+      <div class="drawer-section">
+        <h4>1. Phạm vi và quyền riêng tư</h4>
+        <p style="margin:0;color:var(--text-secondary);">
+          Ứng dụng chạy hoàn toàn cục bộ trên trình duyệt của bạn. Danh sách kỹ năng đã lưu được ghi trong bộ nhớ trình duyệt (<code>localStorage</code>), không yêu cầu đăng nhập và không gửi dữ liệu cá nhân ra máy chủ ngoài.
+        </p>
+      </div>
+      <div class="drawer-section">
+        <h4>2. Cảnh báo an toàn trước khi cài đặt</h4>
+        <p style="margin:0;color:var(--text-secondary);">
+          Kỹ năng AI (<code>SKILL.md</code>) có thể chứa hướng dẫn thực thi dòng lệnh (shell), đọc tệp hệ thống hoặc gọi dịch vụ mạng. Bộ kiểm tra tích hợp chỉ phân tích tĩnh ở mức hỗ trợ ban đầu; bạn chịu trách nhiệm rà soát trực tiếp mã nguồn trên GitHub trước khi chạy lệnh trên môi trường thật.
+        </p>
+      </div>
+      <div class="drawer-section">
+        <h4>3. Giấy phép kho mã nguồn mở</h4>
+        <p style="margin:0;color:var(--text-secondary);">
+          Thông tin mô tả và siêu dữ liệu kỹ năng được lập chỉ mục từ 11 kho công khai trên GitHub theo các giấy phép nguồn mở gốc (MIT, Apache-2.0, CC0-1.0, CC-BY-SA-4.0). Xem danh sách đầy đủ tại mục <a href="#kho-nguon" id="policy-goto-sources">Kho nguồn</a>.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/catalog.js"></script>
+  <script src="assets/engines.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
